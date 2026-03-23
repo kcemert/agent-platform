@@ -330,3 +330,37 @@ F9 (Value Measurement) → DMAIC Measure and Control phases require F9 instrumen
 2. **M1** (RCCA) → structure the fix and verify it
 3. **M5** (PDCA) → standardize the improvement into the monthly cycle
 4. **M4** (FMEA) → if the failure was severe, proactively assess other similar patterns for the same failure mode
+
+---
+
+## M7 — Therefore / But (Narrative Causality)
+
+**Source:** Trey Parker & Matt Stone, South Park (storytelling discipline)
+
+**What it is:** A one-rule test that forces every sentence in a narrative to connect causally to the one before it. Replace every "and then" with either "therefore" (logical consequence) or "but" (tension/obstacle). If neither word fits, the sentence doesn't belong.
+
+**The rule:**
+```
+BAD:  "We understand your process. And we build agents. And they integrate with your systems."
+GOOD: "We understand your process — therefore our agents fit your workflow on day one.
+       But most AI tools require months of configuration — therefore we start with a
+       6-week pilot where you see results before committing."
+```
+
+**Why it works:** "And then" narratives are lists. "Therefore/But" narratives have logic and tension — they move forward causally. Readers follow logic; they skim lists.
+
+**The test:** Take any paragraph of client copy. Replace every conjunction with "therefore" or "but." If a sentence breaks the chain — if neither word works as a connector — cut or rewrite it.
+
+**Platform application:**
+- Tightening any pitch paragraph (Mary email, deck opener, proposal intro)
+- Contrato A6 Demo Prep: the demo narrative should pass the Therefore/But test
+- Reviewing any agent recommendation output — does the reasoning flow causally?
+- Contrato A1 Interview Conductor: keeps the conversation moving forward, not listing
+
+**Relationship to frameworks:**
+```
+F32 (StoryBrand) → Therefore/But is the connective tissue between StoryBrand beats
+F33 (SCQA) → use to tighten the flow between Situation → Complication → Answer
+F34 (Promised Land) → each of the four moves should connect via Therefore/But
+F28 (WHY/WHAT/HOW) → Therefore/But ensures WHY → WHAT → HOW flows causally, not as a list
+```

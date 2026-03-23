@@ -6,7 +6,7 @@
 
 ## The System in One Paragraph
 
-**Frameworks** (F1–F31) structure how you think about any problem — discovery, design, governance, value, improvement. **Methodologies** (M1–M6) are the processes you run when something needs to be fixed or improved. **Agents** are what you build once the frameworks have defined the problem and the authority boundary. The three connect in a closed loop: frameworks design the agent correctly → the agent executes → methodologies fix the agent when it drifts → corrections become new patterns → patterns improve the next agent generation. The loop never closes (F27). That's the design.
+**Frameworks** (F1–F34) structure how you think about any problem — discovery, design, governance, value, improvement. **Methodologies** (M1–M6) are the processes you run when something needs to be fixed or improved. **Agents** are what you build once the frameworks have defined the problem and the authority boundary. The three connect in a closed loop: frameworks design the agent correctly → the agent executes → methodologies fix the agent when it drifts → corrections become new patterns → patterns improve the next agent generation. The loop never closes (F27). That's the design.
 
 ---
 
@@ -98,6 +98,29 @@ F13 (classify the type of value)
 
 ### Group 5: Client Delivery & Scale
 *Use when onboarding a client or deploying across multiple personas.*
+
+---
+
+### Group 7: Narrative & Communication
+*Use when writing any client-facing copy — pitches, decks, emails, demo scripts.*
+
+| Framework | What it does | When to reach for it |
+|---|---|---|
+| **F32** StoryBrand | Customer is the hero, you are the guide — never reverse this | Any pitch email, deck opener, portal copy |
+| **F33** SCQA | Situation → Complication → Question → Answer — lead with the answer | Executive emails, board slides, consulting narratives |
+| **F34** Promised Land | Name the shift → old way fails → new promised land → prove it | Opening a first meeting, platform positioning, Contrato contractor training |
+| **M7** Therefore/But | Every narrative beat connects causally — no "and then" | Tightening any paragraph; testing reasoning flow |
+
+**The narrative stack for a cold pitch:**
+```
+F34 (Promised Land) → set the world context (the shift is happening)
+  ↓
+F32 (StoryBrand) → centre the customer in that world (they are the hero)
+  ↓
+F33 (SCQA) → structure the message (answer first, then support)
+  ↓
+M7 (Therefore/But) → test that every sentence earns its place
+```
 
 | Framework | What it does | When to reach for it |
 |---|---|---|

@@ -1561,3 +1561,136 @@ F11 (Data Readiness) → Step 4 data dependency score gates which features ship 
 F28 (WHY/WHAT/HOW) → F31 is the WHAT→HOW bridge for persona-facing work — jobs are WHAT, features are HOW
 F19 (Persona Dashboard Quality) → F31 produces the spec that F19 evaluates
 ```
+
+---
+
+## F32 — StoryBrand (Customer as Hero)
+
+**Source:** Donald Miller, *Building a StoryBrand* (2017)
+
+**Core principle:** The customer is always the hero of the story. The platform, seller, or guide is never the hero — they are Yoda to the customer's Luke. Every pitch, email, and deck that centres on "we" or "our platform" fails this test.
+
+**The failure modes to eliminate:**
+- Leading with features ("we built an AI agent platform with 31 frameworks")
+- Making the seller the hero ("we've spent years solving this problem")
+- Burying the customer's goal under product description
+
+**The StoryBrand template:**
+```
+[Customer] wants [goal].
+But [obstacle stands in the way].
+[Guide] gives them [clear plan] so they can [succeed]
+— and avoid [the failure they fear].
+```
+
+**Applied to Kimre:**
+```
+Mary wants to run a business where her team works on what only they can do.
+But every week, hours disappear into coordination work — chasing certs,
+re-entering data, reacting to delays. We give her a plan to automate that
+coordination — so her team focuses on the craft, and nothing falls through.
+```
+
+**Platform application:**
+- Any client-facing pitch email or opening paragraph
+- Deck slide 1 (the opening frame — always customer's world, not our product)
+- Portal homepage copy
+- Contrato contractor training: how to open an SBO discovery conversation
+
+**Relationship to frameworks:**
+```
+F28 (WHY/WHAT/HOW) → WHY layer is always customer-centric (StoryBrand is the narrative form of WHY)
+F12 (Stakeholder Personas) → persona brief feeds the "customer wants / obstacle" section
+F31 (Feature Identification Chain) → the "plan" in the template comes from F31 features
+M7 (Therefore/But) → the narrative connective tissue between StoryBrand beats
+```
+
+---
+
+## F33 — SCQA (Minto Pyramid Principle)
+
+**Source:** Barbara Minto, McKinsey & Company (1970s); *The Pyramid Principle* (1985)
+
+**Core principle:** Lead with the answer. Busy executives do not want to follow your reasoning to reach a conclusion — state the conclusion first, then support it. "You think bottom-up, but you present top-down."
+
+**The four beats:**
+
+| Beat | What it does | Rule |
+|---|---|---|
+| **Situation** | Shared context both parties accept as true | Keep it short — one sentence if possible |
+| **Complication** | What has changed or what tension exists | This is why the email/meeting matters |
+| **Question** | The implied question the complication raises | Often unstated but must be answerable by the Answer |
+| **Answer** | Your recommendation or key message — stated first | Never buried at the end |
+
+**Two orderings:**
+- **Deductive (SCQA):** Situation → Complication → Question → Answer — best for new ideas or when you need to earn credibility before the answer
+- **Direct (Answer first):** Answer → Situation + Complication as support — best for trusted relationships or urgent executive communication
+
+**Applied to a Kimre pitch:**
+```
+Situation:   Kimre builds custom mist eliminators for process industries —
+             every order is a project that runs through four people and a dozen handoffs.
+Complication: That coordination is eating time that should go to engineering and
+             customer relationships.
+Question:    What would it take to make that coordination run automatically?
+Answer:      We build agents that do exactly that — and we already have one
+             running at Kimre today.
+```
+
+**Platform application:**
+- Executive emails (Mary, a CFO, a VP)
+- Deck narrative spine — each section has its own SCQA
+- Consulting deliverable structure (findings → so what → recommendation)
+- Contrato A4 output: the app spec intro uses SCQA to frame the problem for the myagents builder
+
+**Relationship to frameworks:**
+```
+F28 (WHY/WHAT/HOW) → SCQA is the narrative delivery vehicle for a F28 analysis
+F8 (Engagement Model) → Discovery → Pilot → Platform maps to Situation → Complication → Answer
+F32 (StoryBrand) → SCQA is the structure; StoryBrand is the framing (customer as hero)
+M7 (Therefore/But) → use to tighten the flow between SCQA beats
+```
+
+---
+
+## F34 — Promised Land (Raskin Narrative)
+
+**Source:** Andy Raskin, strategic narrative consultant
+
+**Core principle:** Don't pitch a product — pitch a world that is changing and the new promised land your customer can reach. The best pitches name a shift already happening, show why the old way no longer works, define the future state worth striving for, and prove you can get them there.
+
+**The four moves:**
+
+| Move | What it does |
+|---|---|
+| **1. Name the shift** | Identify a change already happening in the world — not your opinion, an observable fact |
+| **2. Show the old way fails** | Explain why the previous approach no longer works in the new world |
+| **3. Define the promised land** | Describe the future state — specific, desirable, achievable but not yet the norm |
+| **4. Prove you can deliver** | Evidence (pilot results, reference client, working demo) that you're the guide who can get them there |
+
+**Applied to the AI agents platform:**
+```
+Shift:         ETO manufacturers that respond to RFQs faster and give customers
+               real-time order visibility are winning business from those that don't.
+Old way fails: Manual coordination — email chains, spreadsheets, whiteboard
+               milestones — can't scale with rising order complexity.
+Promised land: A Kimre where Janet closes quotes faster, Frank never discovers
+               a shortage mid-fabrication, and Mary sees the whole business in
+               one view before her first coffee.
+Proof:         The Material Requisition Agent is already running. Here's what
+               Frank saw in week one.
+```
+
+**Platform application:**
+- Opening a first meeting or cold outreach with a new client
+- Slide 2 of any pitch deck (after StoryBrand opener)
+- Contrato contractor training: how to frame why the SBO should care about an app at all
+- Platform positioning: why AI agents now, not in 5 years
+
+**Relationship to frameworks:**
+```
+F28 (WHY/WHAT/HOW) → "Name the shift" = WHY; "Promised land" = WHAT; "Prove it" = HOW
+F8 (Engagement Model) → Promised Land frames the destination; F8 is the path
+F24 (Business Model Reinvention) → Promised Land often describes a reinvented model, not just a better process
+F32 (StoryBrand) → combine: Promised Land sets the world context; StoryBrand centres the customer in it
+```
